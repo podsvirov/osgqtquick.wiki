@@ -1,6 +1,6 @@
 # Translation
 
-**English** | **Русский**
+**English** | [Русский](../osgQtQuick-2.0-Russian)
 
 This article has been automatically translated into English. Edits are welcome.
 This is the original article written in Russian.
