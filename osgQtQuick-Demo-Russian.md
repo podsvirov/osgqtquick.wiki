@@ -45,4 +45,4 @@
 
 # Встречайте osgQtQuick 2.0
 
-Подробнее [здесь](wiki/osgQtQuick-2.0-Russian).
+Подробнее [здесь](osgQtQuick-2.0-Russian).
