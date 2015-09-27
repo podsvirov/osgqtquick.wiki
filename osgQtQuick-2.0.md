@@ -45,6 +45,8 @@ Meet osgQtQuick 2.0!
 
 The test [sokoban.qml](https://github.com/podsvirov/osgqtquick/blob/develop/tests/sokoban.qml) script.
 
+![Sokoban Screen](https://github.com/podsvirov/osgqtquick/blob/gh-repos/images/sokoban.png)
+
 # History
 
 The first attempts at integrating OpenSceneGraph Qt Quick been taken back in 2013.
