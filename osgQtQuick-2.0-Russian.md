@@ -41,6 +41,7 @@
 
 Тестовый [sokoban.qml](https://github.com/podsvirov/osgqtquick/blob/develop/tests/sokoban.qml) скрипт.
 
+![Кладовщик](https://github.com/podsvirov/osgqtquick/blob/gh-repos/images/sokoban.png)
 # История
 
 Первые попытки интеграции OpenSceneGraph в Qt Quick были предприняты в далеком 2013 году.
